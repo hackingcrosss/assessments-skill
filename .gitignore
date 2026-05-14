@@ -1,0 +1,8 @@
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/.claude.env
+.env
+*.env
+*.log
+evidence/
+.pentest-scope
